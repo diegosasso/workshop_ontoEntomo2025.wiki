@@ -16,3 +16,13 @@
 - **_Python (via Anaconda, recomendado)_**: https://www.anaconda.com/download
 - **_PhenoScript (instalação simples, configurações opcionais não são necessárias)_**: https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code
 - **_PhenoSpy_**: https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy
+
+---
+
+## 📁 Repositórios para ontologias
+- É sugerido que os alunos verifiquem algumas ontologias que utilizaremos ao longo das atividades práticas, por exemplo, [UBERON](https://www.ebi.ac.uk/ols4/ontologies/uberon) (_Uber-anatomy ontology_), [AISM]() (_Ontology for the Anatomy of the Insect SkeletoMuscular system_), [BSPO](https://www.ebi.ac.uk/ols4/ontologies/bspo) (_Biological Spatial Ontology_), [PATO](https://www.ebi.ac.uk/ols4/ontologies/pato) (_Phenotype And Trait Ontology_), etc.
+- No entanto, não é necessário (e nem esperado) que se tenham conhecimentos prévios em nenhuma das áreas de conhecimentos representadas por essas ontologias.
+- O objetivo é apenas que os alunos se familiarizarem com a ideia geral de como as ontologias estão organizadas nesses repositórios, como verificar definições de termos e relações entre termos, a taxonomia de classes e subclasses, etc.
+- Por exemplo, no repositório e visualizador online de ontologias OLS ([Ontology Lookup Service](https://www.ebi.ac.uk/ols4/)), ao escolhermos a ontologia [AISM](https://www.ebi.ac.uk/ols4/ontologies/aism) é possível verificar as definições de diferentes classes na aba "**_Classes_**"; ao selecionar uma classe de interesse, por exemplo "**_insect leg_**", tipo de visualização, por exemplo "**_Graph_**", e tipo de propriedade, por exemplo "**_subClassOf_**", é possível verificar que essa classe é uma subclasse de "_insect appendage_" e que "_fore leg_", "_mid leg_" e "_hing leg_" são subclasses de "_insect leg_". 
+
+ 
