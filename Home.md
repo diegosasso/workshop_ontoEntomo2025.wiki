@@ -6,7 +6,7 @@
 
 ## 👩‍🏫 Lecturers / Ministrantes
 - **Dr. Diego S. Porto**  
-- **Thiago S. R. Silva**
+- **Dr. Thiago S. R. Silva**
 
 ---
 
