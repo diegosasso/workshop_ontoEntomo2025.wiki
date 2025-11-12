@@ -17,6 +17,55 @@
 - **_PhenoScript (instalação simples, configurações opcionais não são necessárias)_**: https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code
 - **_PhenoSpy_**: https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy
 
+### 🐍 Criando um ambiente Conda no VS Code
+
+Se você optar por usar o **Anaconda**, siga os passos abaixo para configurar seu ambiente diretamente no **VS Code**:
+
+1. **Abra o terminal do VS Code**
+
+   - No menu superior, vá em:  
+     `View` → `Terminal`  
+   - Isso abrirá um terminal integrado (onde o Conda já deve estar disponível, se instalado corretamente).
+
+2. **Crie um novo ambiente Conda**
+
+   ```bash
+   conda create -n phenobees python=3.10
+   ```
+
+> Substitua `phenobees` pelo nome que desejar para seu ambiente.
+
+3. **Ative o ambiente**
+
+   ```bash
+   conda activate phenobees
+   ```
+
+4. **Instale os pacotes necessários**
+
+   - Instale o pacote principal do curso.
+
+   ```bash
+   pip install phenospy
+   ```
+
+5. **Conecte o VSCode ao ambiente**
+
+   - No VS Code, pressione `Ctrl + Shift + P` (ou `Cmd + Shift + P` no macOS)
+   - Digite: `Python: Select Interpreter`.
+   - Escolha o ambiente `phenobees` criado.
+
+6. **Verifique se está tudo funcionando**
+
+   - No terminal ativo, rode:
+
+   ```bash
+   python -m phenospy --help
+   ```
+   - Se o comando responder, o ambiente está pronto!
+
+> 💡 Dica: Sempre que abrir o VS Code para o curso, lembre-se de ativar o ambiente com `conda activate phenobees` antes de executar scripts Python.
+
 ---
 
 ## 📁 Repositórios para ontologias
