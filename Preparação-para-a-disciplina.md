@@ -33,7 +33,7 @@ Se você optar por usar o **Anaconda**, siga os passos abaixo para configurar se
    conda create -n phenobees python=3.10
    ```
 
-> Substitua `phenobees` pelo nome que desejar para seu ambiente.
+> Substitua `phenobees` pelo nome que desejar para seu ambiente. Antes de especificar a versão do Python à ser instalada com o novo ambiente, verifique qual a versão estável mais recente disponível.
 
 3. **Ative o ambiente**
 
