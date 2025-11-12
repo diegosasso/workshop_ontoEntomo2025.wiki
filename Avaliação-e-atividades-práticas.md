@@ -8,7 +8,8 @@
 ---
 
 ## ✏️ **Atividade 1 - Construção de ontologias utilizando Protégé**
-- Short description
+- Nesta atividade expositiva e acompanhanda, utilizaremos o editor de ontologias Protégé para criar classes e suas respectivas definições. Protégé é um software intuitivo usado para engenharia de ontologias que aceita diferentes sintaxes para confecção de entidades. Apesar de ter um foco na criação de conceitos, o software também possibilita a criação e gerenciamento de instâncias, criação e gerenciamento de propriedades relacionais (i.e., 'propriedades de objetos', 'propriedades de dados' e 'propriedades de anotação') e raciocínio automatizado.
+- Para esta atividade utilizaremos três organismos hipotéticos que serão utilizados como modelo para a criação de classes anatômicas hipotéticas.
 
 ---
 
