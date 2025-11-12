@@ -1,7 +1,7 @@
-# 📚 Suggested Readings / Leituras Sugeridas
+# 📚 Leituras Sugeridas / Suggested Readings
 
 **Workshop:** *Introdução ao uso de ontologias e outras ferramentas semânticas no estudo da biodiversidade*  
-**Lecturers:** Diego S. Porto & Thiago S. R. Silva  
+**Ministrantes:** Diego S. Porto & Thiago S. R. Silva  
 
 ---
 
